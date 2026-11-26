@@ -69,9 +69,9 @@ and listed apps are **not safety-reviewed**, so check a project before you run i
 - 🔎 **Search and sort** by category, recent updates, downloads or stars
 - 🧭 **Vault Picks** and starter collections for people new to Linux
 - 🗂️ Installs into one **App Images** folder and adds apps to your app menu
-- 🛠️ Runs from source for now. A ready-to-run AppImage is **coming soon**
+- 📦 Downloads for **Arch**, **Fedora**, **Debian** and **Ubuntu**, plus an **AppImage**
 
-**[⬇️ Get AppImage Vault](https://github.com/metalmike17/appimage-vault#install)**
+**[⬇️ Download AppImage Vault](https://github.com/metalmike17/appimage-vault/releases/tag/v0.1.0)** · [Which file do I need?](https://github.com/metalmike17/appimage-vault#install)
 
 <img src="assets/divider.svg" width="100%" alt="">
 
