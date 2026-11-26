@@ -12,8 +12,8 @@
 
 ### 🚀 Projects
 
-<a href="https://github.com/metalmike17/appimage-vault"><img src="assets/card-appimagevault.svg" width="32%" alt="AppImage Vault"></a>
 <a href="https://github.com/metalmike17/diskmd"><img src="assets/card-diskmd.svg" width="32%" alt="DiskMD"></a>
+<a href="https://github.com/metalmike17/appimage-vault"><img src="assets/card-appimagevault.svg" width="32%" alt="AppImage Vault"></a>
 <a href="https://github.com/metalmike17/Ghostwire-OSINT"><img src="assets/card-ghostwire.svg" width="32%" alt="GHOSTWIRE"></a>
 <a href="https://github.com/metalmike17/protonmd"><img src="assets/card-protonmd.svg" width="32%" alt="ProtonMD"></a>
 <a href="https://github.com/metalmike17/termanim"><img src="assets/card-termanim.svg" width="32%" alt="termanim"></a>
@@ -47,6 +47,31 @@ healthy, watch it, back up now. No `smartctl` flags and no cryptic attribute tab
 - 📦 **AppImage**, **Fedora (rpm)**, **Debian/Ubuntu (deb)** and **Arch (PKGBUILD)**
 
 **[⬇️ Download DiskMD](https://github.com/metalmike17/diskmd/releases/latest)**
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+## 📦 AppImage Vault
+
+<p>
+  <a href="https://github.com/metalmike17/appimage-vault"><img alt="AppImage Vault early beta" src="https://img.shields.io/badge/AppImage%20Vault-0.1.0%20beta-FF2BD6?style=for-the-badge&labelColor=0D0F14"></a>
+  <img alt="License" src="https://img.shields.io/badge/license-GPL--3.0-00C8D6?style=for-the-badge&labelColor=0D0F14">
+  <a href="https://github.com/metalmike17/appimage-vault/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/metalmike17/appimage-vault?style=for-the-badge&labelColor=0D0F14&color=FF2BD6"></a>
+</p>
+
+**[AppImage Vault](https://github.com/metalmike17/appimage-vault)** is a desktop store for Linux AppImages published
+on GitHub. Browse more than 9,800 apps, then install, update and remove them from one place. It's an early beta,
+and listed apps are **not safety-reviewed**, so check a project before you run it.
+
+<p align="center">
+  <a href="https://github.com/metalmike17/appimage-vault"><img src="https://raw.githubusercontent.com/metalmike17/appimage-vault/main/docs/screenshots/discover.png" width="620" alt="AppImage Vault's Discover page"></a>
+</p>
+
+- 🔎 **Search and sort** by category, recent updates, downloads or stars
+- 🧭 **Vault Picks** and starter collections for people new to Linux
+- 🗂️ Installs into one **App Images** folder and adds apps to your app menu
+- 🛠️ Runs from source for now. A ready-to-run AppImage is **coming soon**
+
+**[⬇️ Get AppImage Vault](https://github.com/metalmike17/appimage-vault#install)**
 
 <img src="assets/divider.svg" width="100%" alt="">
 
@@ -164,31 +189,6 @@ program responsible, says what that program is, and what to do about it.
 - ✅ Packages for **Fedora, Arch and Debian/Ubuntu**, plus an **AppImage**
 
 **[⬇️ Get WhySlow](https://github.com/metalmike17/whyslow/releases/latest)**
-
-<img src="assets/divider.svg" width="100%" alt="">
-
-## 📦 AppImage Vault
-
-<p>
-  <a href="https://github.com/metalmike17/appimage-vault"><img alt="AppImage Vault early beta" src="https://img.shields.io/badge/AppImage%20Vault-0.1.0%20beta-FF2BD6?style=for-the-badge&labelColor=0D0F14"></a>
-  <img alt="License" src="https://img.shields.io/badge/license-GPL--3.0-00C8D6?style=for-the-badge&labelColor=0D0F14">
-  <a href="https://github.com/metalmike17/appimage-vault/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/metalmike17/appimage-vault?style=for-the-badge&labelColor=0D0F14&color=FF2BD6"></a>
-</p>
-
-**[AppImage Vault](https://github.com/metalmike17/appimage-vault)** is a desktop store for Linux AppImages published
-on GitHub. Browse more than 9,800 apps, then install, update and remove them from one place. It's an early beta,
-and listed apps are **not safety-reviewed**, so check a project before you run it.
-
-<p align="center">
-  <a href="https://github.com/metalmike17/appimage-vault"><img src="https://raw.githubusercontent.com/metalmike17/appimage-vault/main/docs/screenshots/discover.png" width="620" alt="AppImage Vault's Discover page"></a>
-</p>
-
-- 🔎 **Search and sort** by category, recent updates, downloads or stars
-- 🧭 **Vault Picks** and starter collections for people new to Linux
-- 🗂️ Installs into one **App Images** folder and adds apps to your app menu
-- 🛠️ Runs from source for now. A ready-to-run AppImage is **coming soon**
-
-**[⬇️ Get AppImage Vault](https://github.com/metalmike17/appimage-vault#install)**
 
 <img src="assets/divider.svg" width="100%" alt="">
 
