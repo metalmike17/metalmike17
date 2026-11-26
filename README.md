@@ -98,7 +98,7 @@ The usual suspects:
 - 🧩 **A missing runtime.** The game needs vcredist or .NET, and the prefix has neither.
 - 🛡️ **Anti-cheat.** Sometimes the answer really is "this one won't run", and knowing that saves hours.
 
-Each fix is easy once you know it. Finding it is the hard part, so I'm building a tool that finds it for you.
+Each fix is easy once you know it. Finding it is the hard part. That's why I built ProtonMD: to help find it.
 
 **[ProtonMD](https://github.com/metalmike17/protonmd)** is a doctor for your Linux games. Point it at your
 Steam library and it checks your GPU drivers, Vulkan, kernel limits, Wine prefixes, Proton versions,
@@ -126,8 +126,8 @@ show you the exact command and ask first.
   <img alt="License" src="https://img.shields.io/badge/license-MIT-00C8D6?style=for-the-badge&labelColor=0D0F14">
 </p>
 
-**[GHOSTWIRE](https://github.com/metalmike17/Ghostwire-OSINT)** is every OSINT tool you actually use, in one neon-lit
-desktop cockpit. Pick a module, fill in a target, hit **Start**, and watch the results stream in. No flags to
+**[GHOSTWIRE](https://github.com/metalmike17/Ghostwire-OSINT)** brings OSINT tools (research using public information)
+into one desktop app. Use it lawfully and respect people's privacy. Pick a module, fill in a target, hit **Start**, and watch the results stream in. No flags to
 remember and no copy-pasting between terminals.
 
 <p align="center">
@@ -204,4 +204,4 @@ program responsible, says what that program is, and what to do about it.
 <img src="assets/divider.svg" width="100%" alt="">
 
 
-<p align="center"><i>If DiskMD or ProtonMD saves you an evening of debugging, a ⭐ on the repo is the best thank-you.</i></p>
+<p align="center"><i>If one of these tools helps you, a ⭐ on its project is appreciated.</i></p>
