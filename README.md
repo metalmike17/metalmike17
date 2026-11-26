@@ -75,7 +75,14 @@ and listed apps are **not safety-reviewed**, so check a project before you run i
 
 <img src="assets/divider.svg" width="100%" alt="">
 
-## 🎮 Why does my game work on Windows and crash on Linux?
+## 🔧 ProtonMD
+
+<p>
+  <a href="https://github.com/metalmike17/protonmd"><img alt="ProtonMD" src="https://img.shields.io/github/v/release/metalmike17/protonmd?style=for-the-badge&labelColor=0D0F14&color=FF2BD6&label=ProtonMD"></a>
+  <img alt="License" src="https://img.shields.io/badge/license-GPL--3.0-00C8D6?style=for-the-badge&labelColor=0D0F14">
+</p>
+
+### 🎮 Why does my game work on Windows and crash on Linux?
 
 Linux gaming is better than it has ever been, and it still breaks in ways that are hard to see.
 A game built for Windows runs through a stack of translation layers: **Proton** wraps **Wine**,
@@ -92,15 +99,6 @@ The usual suspects:
 - 🛡️ **Anti-cheat.** Sometimes the answer really is "this one won't run", and knowing that saves hours.
 
 Each fix is easy once you know it. Finding it is the hard part, so I'm building a tool that finds it for you.
-
-<img src="assets/divider.svg" width="100%" alt="">
-
-## 🔧 ProtonMD
-
-<p>
-  <a href="https://github.com/metalmike17/protonmd"><img alt="ProtonMD" src="https://img.shields.io/github/v/release/metalmike17/protonmd?style=for-the-badge&labelColor=0D0F14&color=FF2BD6&label=ProtonMD"></a>
-  <img alt="License" src="https://img.shields.io/badge/license-GPL--3.0-00C8D6?style=for-the-badge&labelColor=0D0F14">
-</p>
 
 **[ProtonMD](https://github.com/metalmike17/protonmd)** is a doctor for your Linux games. Point it at your
 Steam library and it checks your GPU drivers, Vulkan, kernel limits, Wine prefixes, Proton versions,
