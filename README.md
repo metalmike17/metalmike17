@@ -44,6 +44,14 @@ and decide what changes.
 > back up important files and use it at your own risk. So far it has been tested on one PC (an evaluation edition of
 > Windows 11 IoT Enterprise LTSC), with no independent security audit.
 
+**[⬇️ Download WinBlazer (beta)](https://github.com/metalmike17/WinBlazer/releases/tag/v0.1.0)** · [Report a bug](https://github.com/metalmike17/WinBlazer/issues)
+
+<sub>The installer isn't code-signed, so Windows may warn you or block it. <a href="https://github.com/metalmike17/WinBlazer#download-and-install">Read this before installing</a>.</sub>
+
+<details>
+<summary><b>&#128269; See features and screenshot</b> (click to open)</summary>
+<br>
+
 <p align="center">
   <a href="https://github.com/metalmike17/WinBlazer"><img src="https://raw.githubusercontent.com/metalmike17/WinBlazer/main/docs/screenshot.png" width="620" alt="WinBlazer's dashboard"></a>
 </p>
@@ -74,9 +82,7 @@ and decide what changes.
 - No speed promises: many tweaks make little or no measurable difference
 - 📦 **Installer or portable ZIP** (portable has no administrator features), plus [PowerShell and build-it-yourself options](https://github.com/metalmike17/WinBlazer#download-and-install), for 64-bit Windows 11 and Windows 10 (2004 or newer). Built in C#, with the .NET files included
 
-**[⬇️ Download WinBlazer (beta)](https://github.com/metalmike17/WinBlazer/releases/tag/v0.1.0)** · [Report a bug](https://github.com/metalmike17/WinBlazer/issues)
-
-<sub>The installer isn't code-signed, so Windows may warn you or block it. <a href="https://github.com/metalmike17/WinBlazer#download-and-install">Read this before installing</a>.</sub>
+</details>
 
 <img src="assets/divider.svg" width="100%" alt="">
 
@@ -92,6 +98,12 @@ and decide what changes.
 SMART data from every SSD, NVMe and hard drive in your PC (USB enclosures included), and tells you what it means:
 healthy, watch it, back up now. No `smartctl` flags and no cryptic attribute tables.
 
+**[⬇️ Download DiskMD](https://github.com/metalmike17/diskmd/releases/latest)**
+
+<details>
+<summary><b>&#128269; See features and screenshot</b> (click to open)</summary>
+<br>
+
 <p align="center">
   <a href="https://github.com/metalmike17/diskmd"><img src="https://raw.githubusercontent.com/metalmike17/diskmd/main/docs/screenshot.png" width="620" alt="DiskMD checking four drives"></a>
 </p>
@@ -103,7 +115,7 @@ healthy, watch it, back up now. No `smartctl` flags and no cryptic attribute tab
 - ✅ **Shareable report** with serial numbers removed; nothing is uploaded
 - 📦 **AppImage**, **Fedora (rpm)**, **Debian/Ubuntu (deb)** and **Arch (PKGBUILD)**
 
-**[⬇️ Download DiskMD](https://github.com/metalmike17/diskmd/releases/latest)**
+</details>
 
 <img src="assets/divider.svg" width="100%" alt="">
 
@@ -119,6 +131,12 @@ healthy, watch it, back up now. No `smartctl` flags and no cryptic attribute tab
 on GitHub. Browse more than 9,800 apps, then install, update and remove them from one place. It's an early beta,
 and listed apps are **not safety-reviewed**, so check a project before you run it.
 
+**[⬇️ Download AppImage Vault](https://github.com/metalmike17/appimage-vault/releases/tag/v0.1.0)** · [Which file do I need?](https://github.com/metalmike17/appimage-vault#install)
+
+<details>
+<summary><b>&#128269; See features and screenshot</b> (click to open)</summary>
+<br>
+
 <p align="center">
   <a href="https://github.com/metalmike17/appimage-vault"><img src="https://raw.githubusercontent.com/metalmike17/appimage-vault/main/docs/screenshots/discover.png" width="620" alt="AppImage Vault's Discover page"></a>
 </p>
@@ -128,7 +146,7 @@ and listed apps are **not safety-reviewed**, so check a project before you run i
 - 🗂️ Installs into one **App Images** folder and adds apps to your app menu
 - 📦 Downloads for **Arch**, **Fedora**, **Debian** and **Ubuntu**, plus an **AppImage**
 
-**[⬇️ Download AppImage Vault](https://github.com/metalmike17/appimage-vault/releases/tag/v0.1.0)** · [Which file do I need?](https://github.com/metalmike17/appimage-vault#install)
+</details>
 
 <img src="assets/divider.svg" width="100%" alt="">
 
@@ -140,6 +158,15 @@ and listed apps are **not safety-reviewed**, so check a project before you run i
 </p>
 
 ### 🎮 Why does my game work on Windows and crash on Linux?
+
+**[ProtonMD](https://github.com/metalmike17/protonmd)** is a doctor for your Linux games. Point it at your
+Steam library and it checks your GPU drivers, Vulkan, kernel limits, Wine prefixes, Proton versions,
+launch options and shader caches. It tells you what's wrong in plain language, and offers fixes that
+show you the exact command and ask first.
+
+<details>
+<summary><b>&#128269; See why I built it, features and screenshot</b> (click to open)</summary>
+<br>
 
 Linux gaming is better than it has ever been, and it still breaks in ways that are hard to see.
 A game built for Windows runs through a stack of translation layers: **Proton** wraps **Wine**,
@@ -157,11 +184,6 @@ The usual suspects:
 
 Each fix is easy once you know it. Finding it is the hard part. That's why I built ProtonMD: to help find it.
 
-**[ProtonMD](https://github.com/metalmike17/protonmd)** is a doctor for your Linux games. Point it at your
-Steam library and it checks your GPU drivers, Vulkan, kernel limits, Wine prefixes, Proton versions,
-launch options and shader caches. It tells you what's wrong in plain language, and offers fixes that
-show you the exact command and ask first.
-
 <p align="center">
   <a href="https://github.com/metalmike17/protonmd"><img src="https://raw.githubusercontent.com/metalmike17/protonmd/main/docs/screenshot.png" width="620" alt="ProtonMD checking a Steam game"></a>
 </p>
@@ -173,6 +195,8 @@ show you the exact command and ask first.
 
 **Got a game that won't run, or a fix you wish a tool would catch?**
 [Open an issue](https://github.com/metalmike17/protonmd/issues/new/choose). New checks are the best way to help.
+
+</details>
 
 <img src="assets/divider.svg" width="100%" alt="">
 
@@ -187,6 +211,12 @@ show you the exact command and ask first.
 into one desktop app. Use it lawfully and respect people's privacy. Pick a module, fill in a target, hit **Start**, and watch the results stream in. No flags to
 remember and no copy-pasting between terminals.
 
+**[⬇️ Download GHOSTWIRE](https://github.com/metalmike17/Ghostwire-OSINT/releases/latest)**
+
+<details>
+<summary><b>&#128269; See features and screenshot</b> (click to open)</summary>
+<br>
+
 <p align="center">
   <a href="https://github.com/metalmike17/Ghostwire-OSINT"><img src="https://raw.githubusercontent.com/metalmike17/Ghostwire-OSINT/main/docs/screenshot.png" width="620" alt="GHOSTWIRE desktop app"></a>
 </p>
@@ -195,7 +225,7 @@ remember and no copy-pasting between terminals.
 - 📦 Downloads for **Linux** (AppImage, deb, rpm, Flatpak), plus experimental **Windows** and **macOS** builds
 - 🔓 Free and open source under MIT, using public sources only
 
-**[⬇️ Download GHOSTWIRE](https://github.com/metalmike17/Ghostwire-OSINT/releases/latest)**
+</details>
 
 <img src="assets/divider.svg" width="100%" alt="">
 
@@ -210,6 +240,12 @@ remember and no copy-pasting between terminals.
 terminal windows fall, bounce, slingshot, glitch or fade into place instead of just appearing, and one hotkey
 summons a drop-down terminal with the same animations.
 
+**[⬇️ Get termanim](https://github.com/metalmike17/termanim/releases/latest)**
+
+<details>
+<summary><b>&#128269; See features and demo</b> (click to open)</summary>
+<br>
+
 <p align="center">
   <a href="https://github.com/metalmike17/termanim"><img src="https://raw.githubusercontent.com/metalmike17/termanim/main/media/demo.gif" width="620" alt="termanim demo"></a>
 </p>
@@ -218,7 +254,7 @@ summons a drop-down terminal with the same animations.
 - ⌨️ **F12** drop-down terminal, with a GTK4 + libadwaita settings window
 - 📦 Available as a release tarball and an **AUR** package (`PKGBUILD` included)
 
-**[⬇️ Get termanim](https://github.com/metalmike17/termanim/releases/latest)**
+</details>
 
 <img src="assets/divider.svg" width="100%" alt="">
 
@@ -233,6 +269,12 @@ summons a drop-down terminal with the same animations.
 stutter?* It records a few seconds of system health every second, and when something feels slow it names the
 program responsible, says what that program is, and what to do about it.
 
+**[⬇️ Get WhySlow](https://github.com/metalmike17/whyslow/releases/latest)**
+
+<details>
+<summary><b>&#128269; See features and screenshot</b> (click to open)</summary>
+<br>
+
 <p align="center">
   <a href="https://github.com/metalmike17/whyslow"><img src="https://raw.githubusercontent.com/metalmike17/whyslow/main/docs/screenshot.png" width="620" alt="WhySlow explaining a CPU slowdown"></a>
 </p>
@@ -243,7 +285,7 @@ program responsible, says what that program is, and what to do about it.
 - ✅ **Shareable report** with your username, paths and drive names removed; nothing is uploaded
 - ✅ Packages for **Fedora, Arch and Debian/Ubuntu**, plus an **AppImage**
 
-**[⬇️ Get WhySlow](https://github.com/metalmike17/whyslow/releases/latest)**
+</details>
 
 <img src="assets/divider.svg" width="100%" alt="">
 
