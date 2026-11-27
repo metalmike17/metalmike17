@@ -70,9 +70,11 @@ and decide what changes.
 - No ads or usage tracking in the app's code. Some tools use the internet, as [explained here](https://github.com/metalmike17/WinBlazer#internet-use-and-privacy)
 - **Dark and light** themes, with **Ctrl+K** search
 - No speed promises: many tweaks make little or no measurable difference
-- 🪟 Made for **64-bit Windows 10 and 11** in C#. No ready-made download yet: you build it with the .NET 10 SDK
+- 📦 **One installer** for 64-bit Windows 11 and Windows 10 (2004 or newer). Built in C#, with the .NET files included
 
-**[🔥 Try the WinBlazer beta](https://github.com/metalmike17/WinBlazer#install)** · [Report a bug](https://github.com/metalmike17/WinBlazer/issues)
+**[⬇️ Download WinBlazer (beta)](https://github.com/metalmike17/WinBlazer/releases/tag/v0.1.0)** · [Report a bug](https://github.com/metalmike17/WinBlazer/issues)
+
+<sub>The installer isn't code-signed, so Windows may warn you or block it. <a href="https://github.com/metalmike17/WinBlazer#download-and-install">Read this before installing</a>.</sub>
 
 <img src="assets/divider.svg" width="100%" alt="">
 
