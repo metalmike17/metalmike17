@@ -19,6 +19,8 @@
 <a href="https://github.com/metalmike17/protonmd"><img src="assets/card-protonmd.svg" width="32%" alt="ProtonMD"></a>
 <a href="https://github.com/metalmike17/termanim"><img src="assets/card-termanim.svg" width="32%" alt="termanim"></a>
 <a href="https://github.com/metalmike17/whyslow"><img src="assets/card-whyslow.svg" width="32%" alt="WhySlow"></a>
+<a href="#-tools"><img src="assets/card-about.svg" width="32%" alt="About me: tools and setup"></a>
+<a href="https://github.com/metalmike17?tab=repositories"><img src="assets/card-allprojects.svg" width="32%" alt="All projects"></a>
 
 </div>
 
