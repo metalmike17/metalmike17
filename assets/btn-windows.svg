@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 76" width="300" height="76" role="img" aria-label="Jump to WINDOWS">
+  <defs><filter id="g" x="-10%" y="-20%" width="120%" height="140%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+  <style>.m{font-family:"JetBrains Mono","Fira Code",Consolas,"DejaVu Sans Mono",monospace}@keyframes p{0%,100%{stroke-opacity:.5}50%{stroke-opacity:1}}.bd{animation:p 3s ease-in-out infinite}</style>
+  <rect x="4" y="4" width="292" height="68" rx="10" fill="#0D0F14"/>
+  <rect class="bd" x="4" y="4" width="292" height="68" rx="10" fill="none" stroke="#00C8D6" stroke-width="2.5" filter="url(#g)"/>
+  <text class="m" x="150" y="36" text-anchor="middle" font-size="21" font-weight="800" letter-spacing="3" fill="#F2F4F8">WINDOWS</text>
+  <text class="m" x="150" y="58" text-anchor="middle" font-size="12" fill="#00C8D6">WinBlazer &#8595;</text>
+</svg>

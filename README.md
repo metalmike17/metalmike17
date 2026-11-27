@@ -10,6 +10,12 @@
 
 <br><br>
 
+<a href="#-winblazer"><img src="assets/btn-windows.svg" width="30%" alt="Jump to Windows: WinBlazer"></a>
+<a href="#-diskmd"><img src="assets/btn-linux.svg" width="30%" alt="Jump to Linux projects"></a>
+<a href="#-cybersecurity"><img src="assets/btn-security.svg" width="30%" alt="Jump to Cybersecurity"></a>
+
+<br><br>
+
 ### 🚀 Projects
 
 <a href="https://github.com/metalmike17/WinBlazer"><img src="assets/card-winblazer.svg" width="32%" alt="WinBlazer (beta)"></a>
@@ -21,6 +27,10 @@
 <a href="https://github.com/metalmike17/whyslow"><img src="assets/card-whyslow.svg" width="32%" alt="WhySlow"></a>
 <a href="#-tools"><img src="assets/card-about.svg" width="32%" alt="About me: tools and setup"></a>
 <a href="https://github.com/metalmike17?tab=repositories"><img src="assets/card-allprojects.svg" width="32%" alt="All projects"></a>
+
+<br><br>
+
+<img src="assets/now-building.svg" width="97%" alt="Now building: WinBlazer 0.1.0 beta is out. Next: test on more Windows PCs. Then: fix bugs that testers report.">
 
 </div>
 
@@ -286,6 +296,20 @@ program responsible, says what that program is, and what to do about it.
 - ✅ Packages for **Fedora, Arch and Debian/Ubuntu**, plus an **AppImage**
 
 </details>
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+## 🔐 Cybersecurity
+
+**CyberSec grad &amp; pentester | Ethical hacker**
+
+**Featured project: [GHOSTWIRE](https://github.com/metalmike17/Ghostwire-OSINT).** A desktop toolkit for OSINT
+(research using public information), with modules for usernames, domains, IP addresses, metadata and more.
+Use it lawfully and respect people's privacy.
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+<p align="center"><img src="assets/snake.svg" width="100%" alt="A snake moving across a snapshot of my contribution calendar"></p>
 
 <img src="assets/divider.svg" width="100%" alt="">
 
