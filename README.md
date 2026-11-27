@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Mike-Zer0: CyberSec, ethical hacker, photographer" width="100%">
+<img src="assets/banner.svg" alt="Mike-Zer0: CyberSec, ethical hacker, vibe coder" width="100%">
 
 <br>
 
