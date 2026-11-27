@@ -6,12 +6,13 @@
 
 <img alt="CachyOS" src="https://img.shields.io/badge/CachyOS-daily%20driver-00C8D6?style=for-the-badge&labelColor=0D0F14&logo=archlinux&logoColor=white">
 <img alt="Location" src="https://img.shields.io/badge/Wilmington%2C%20NC-FF2BD6?style=for-the-badge&labelColor=0D0F14&logo=googlemaps&logoColor=white">
-<a href="https://github.com/metalmike17?tab=repositories"><img alt="Repos" src="https://img.shields.io/badge/open%20source-6%20projects-00C8D6?style=for-the-badge&labelColor=0D0F14"></a>
+<a href="https://github.com/metalmike17?tab=repositories"><img alt="Repos" src="https://img.shields.io/badge/open%20source-7%20projects-00C8D6?style=for-the-badge&labelColor=0D0F14"></a>
 
 <br><br>
 
 ### 🚀 Projects
 
+<a href="https://github.com/metalmike17/WinBlazer"><img src="assets/card-winblazer.svg" width="32%" alt="WinBlazer (beta)"></a>
 <a href="https://github.com/metalmike17/diskmd"><img src="assets/card-diskmd.svg" width="32%" alt="DiskMD"></a>
 <a href="https://github.com/metalmike17/appimage-vault"><img src="assets/card-appimagevault.svg" width="32%" alt="AppImage Vault"></a>
 <a href="https://github.com/metalmike17/Ghostwire-OSINT"><img src="assets/card-ghostwire.svg" width="32%" alt="GHOSTWIRE"></a>
@@ -20,6 +21,58 @@
 <a href="https://github.com/metalmike17/whyslow"><img src="assets/card-whyslow.svg" width="32%" alt="WhySlow"></a>
 
 </div>
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+## 🔥 WinBlazer
+
+<p>
+  <a href="https://github.com/metalmike17/WinBlazer"><img alt="WinBlazer beta" src="https://img.shields.io/badge/WinBlazer-beta-FF2BD6?style=for-the-badge&labelColor=0D0F14"></a>
+  <img alt="License" src="https://img.shields.io/badge/license-MIT-00C8D6?style=for-the-badge&labelColor=0D0F14">
+  <a href="https://github.com/metalmike17/WinBlazer/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/metalmike17/WinBlazer?style=for-the-badge&labelColor=0D0F14&color=FF2BD6"></a>
+</p>
+
+### ⚡ Take charge of your Windows PC
+
+Junk piles up. Apps sneak into startup. Settings hide five menus deep. **[WinBlazer](https://github.com/metalmike17/WinBlazer)**
+puts cleanup, tuning, monitoring and repair tools in **one glowing dashboard**, so you can see what your PC is doing
+and decide what changes.
+
+> ⚠️ **Beta: still in testing.** Expect bugs. WinBlazer can permanently delete files and change Windows settings, so
+> back up important files and use it at your own risk. So far it has been tested on one PC (an evaluation edition of
+> Windows 11 IoT Enterprise LTSC), with no independent security audit.
+
+<p align="center">
+  <a href="https://github.com/metalmike17/WinBlazer"><img src="https://raw.githubusercontent.com/metalmike17/WinBlazer/main/docs/screenshot.png" width="620" alt="WinBlazer's dashboard"></a>
+</p>
+
+**🧹 Clean up**
+- Clear **temp files, caches and the Recycle Bin**, with optional **automatic cleaning**
+- See **what's eating your disk space**
+- Clear selected **browser data** and some Windows activity traces
+- Remove selected **built-in apps** you don't want, and remove certain broken **registry entries** after a backup
+
+**🎮 Tune it**
+- **Game Mode** applies temporary performance and notification settings, then restores them. It can switch on when it spots a game
+- **63 Windows tweaks** for performance, network, power, visuals and privacy, labeled by risk where it matters
+- **Startup Manager** to choose what launches with Windows
+- **Memory** tools, plus a limiter for background apps
+
+**🩺 Check and fix**
+- **Live monitor** for CPU, memory, disk, network and NVIDIA graphics
+- **Disk repair** using Windows' own tools, and **drive health** data where your drive shares it
+- **Driver Manager** to check for updates and back up third-party drivers
+- **Network tools**: ping, DNS comparison and a download speed test
+- **Shortcut Fixer** for broken shortcuts
+
+**🛟 Built with care**
+- Backups or undo for **many** changes. Cleanup is permanent, and some actions can't be undone
+- No ads or usage tracking in the app's code. Some tools use the internet, as [explained here](https://github.com/metalmike17/WinBlazer#internet-use-and-privacy)
+- **Dark and light** themes, with **Ctrl+K** search
+- No speed promises: many tweaks make little or no measurable difference
+- 🪟 Made for **64-bit Windows 10 and 11** in C#. No ready-made download yet: you build it with the .NET 10 SDK
+
+**[🔥 Try the WinBlazer beta](https://github.com/metalmike17/WinBlazer#install)** · [Report a bug](https://github.com/metalmike17/WinBlazer/issues)
 
 <img src="assets/divider.svg" width="100%" alt="">
 
@@ -193,6 +246,7 @@ program responsible, says what that program is, and what to do about it.
 ## 🧰 Tools
 
 ![Python](https://img.shields.io/badge/-Python-0D0F14?style=flat-square&logo=python&logoColor=00C8D6&labelColor=0D0F14)
+![C#](https://img.shields.io/badge/-C%23-0D0F14?style=flat-square&logo=dotnet&logoColor=00C8D6)
 ![GTK](https://img.shields.io/badge/-GTK4-0D0F14?style=flat-square&logo=gtk&logoColor=00C8D6)
 ![Flatpak](https://img.shields.io/badge/-Flatpak-0D0F14?style=flat-square&logo=flatpak&logoColor=00C8D6)
 ![Arch](https://img.shields.io/badge/-Arch%20Linux-0D0F14?style=flat-square&logo=archlinux&logoColor=00C8D6)
