@@ -132,7 +132,7 @@ healthy, watch it, back up now. No `smartctl` flags and no cryptic attribute tab
 ## 📦 AppImage Vault
 
 <p>
-  <a href="https://github.com/metalmike17/appimage-vault"><img alt="AppImage Vault early beta" src="https://img.shields.io/badge/AppImage%20Vault-0.1.0%20beta-FF2BD6?style=for-the-badge&labelColor=0D0F14"></a>
+  <a href="https://github.com/metalmike17/appimage-vault"><img alt="AppImage Vault early beta" src="https://img.shields.io/badge/AppImage%20Vault-0.1.1%20beta-FF2BD6?style=for-the-badge&labelColor=0D0F14"></a>
   <img alt="License" src="https://img.shields.io/badge/license-GPL--3.0-00C8D6?style=for-the-badge&labelColor=0D0F14">
   <a href="https://github.com/metalmike17/appimage-vault/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/metalmike17/appimage-vault?style=for-the-badge&labelColor=0D0F14&color=FF2BD6"></a>
 </p>
@@ -141,7 +141,7 @@ healthy, watch it, back up now. No `smartctl` flags and no cryptic attribute tab
 on GitHub. Browse more than 9,800 apps, then install, update and remove them from one place. It's an early beta,
 and listed apps are **not safety-reviewed**, so check a project before you run it.
 
-**[⬇️ Download AppImage Vault](https://github.com/metalmike17/appimage-vault/releases/tag/v0.1.0)** · [Which file do I need?](https://github.com/metalmike17/appimage-vault#install)
+**[⬇️ Download AppImage Vault](https://metalmike17.github.io/appimage-vault/#install)** · [Website](https://metalmike17.github.io/appimage-vault/) · [Leave a tip](https://metalmike17.github.io/appimage-vault/#support)
 
 <details>
 <summary><b>&#128269; See features and screenshot</b> (click to open)</summary>
