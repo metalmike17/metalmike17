@@ -4,16 +4,10 @@
 
 <br>
 
-<img alt="CachyOS" src="https://img.shields.io/badge/CachyOS-daily%20driver-00C8D6?style=for-the-badge&labelColor=0D0F14&logo=archlinux&logoColor=white">
+<img alt="CachyOS" src="https://img.shields.io/badge/CachyOS-daily%20driver-3E7B82?style=for-the-badge&labelColor=0D0F14&logo=archlinux&logoColor=white">
 <img alt="Location" src="https://img.shields.io/badge/Wilmington%2C%20NC-FF2BD6?style=for-the-badge&labelColor=0D0F14&logo=googlemaps&logoColor=white">
-<a href="https://github.com/metalmike17?tab=repositories"><img alt="Repos" src="https://img.shields.io/badge/open%20source-7%20projects-00C8D6?style=for-the-badge&labelColor=0D0F14"></a>
+<a href="https://github.com/metalmike17?tab=repositories"><img alt="Repos" src="https://img.shields.io/badge/open%20source-7%20projects-3E7B82?style=for-the-badge&labelColor=0D0F14"></a>
 <a href="https://ko-fi.com/metalmike17"><img alt="Buy me a coffee" src="https://img.shields.io/badge/%E2%98%95%20buy%20me%20a%20coffee-FF2BD6?style=for-the-badge&labelColor=0D0F14&logo=kofi&logoColor=white"></a>
-
-<br><br>
-
-<a href="#-winblazer"><img src="assets/btn-windows.svg" width="30%" alt="Jump to Windows: WinBlazer"></a>
-<a href="#-diskmd"><img src="assets/btn-linux.svg" width="30%" alt="Jump to Linux projects"></a>
-<a href="#-cybersecurity"><img src="assets/btn-security.svg" width="30%" alt="Jump to Cybersecurity"></a>
 
 <br><br>
 
@@ -41,8 +35,8 @@
 
 <p>
   <a href="https://github.com/metalmike17/WinBlazer"><img alt="WinBlazer beta" src="https://img.shields.io/badge/WinBlazer-beta-FF2BD6?style=for-the-badge&labelColor=0D0F14"></a>
-  <img alt="License" src="https://img.shields.io/badge/license-MIT-00C8D6?style=for-the-badge&labelColor=0D0F14">
-  <a href="https://github.com/metalmike17/WinBlazer/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/metalmike17/WinBlazer?style=for-the-badge&labelColor=0D0F14&color=FF2BD6"></a>
+  <img alt="License" src="https://img.shields.io/badge/license-MIT-3E7B82?style=flat-square&labelColor=0D0F14">
+  <a href="https://github.com/metalmike17/WinBlazer/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/metalmike17/WinBlazer?style=flat-square&labelColor=0D0F14&color=3E7B82"></a>
 </p>
 
 ### ⚡ Take charge of your Windows PC
@@ -91,7 +85,7 @@ and decide what changes.
 - No ads or usage tracking in the app's code. Some tools use the internet, as [explained here](https://github.com/metalmike17/WinBlazer#internet-use-and-privacy)
 - **Dark and light** themes, with **Ctrl+K** search
 - No speed promises: many tweaks make little or no measurable difference
-- 📦 **Installer or portable ZIP** (portable has no administrator features), plus [PowerShell and build-it-yourself options](https://github.com/metalmike17/WinBlazer#download-and-install), for 64-bit Windows 11 and Windows 10 (2004 or newer). Built in C#, with the .NET files included
+- **Installer or portable ZIP** (portable has no administrator features), plus [PowerShell and build-it-yourself options](https://github.com/metalmike17/WinBlazer#download-and-install), for 64-bit Windows 11 and Windows 10 (2004 or newer). Built in C#, with the .NET files included
 
 </details>
 
@@ -101,8 +95,8 @@ and decide what changes.
 
 <p>
   <a href="https://github.com/metalmike17/diskmd/releases/latest"><img alt="DiskMD" src="https://img.shields.io/github/v/release/metalmike17/diskmd?style=for-the-badge&labelColor=0D0F14&color=FF2BD6&label=DiskMD"></a>
-  <img alt="License" src="https://img.shields.io/badge/license-MIT-00C8D6?style=for-the-badge&labelColor=0D0F14">
-  <a href="https://github.com/metalmike17/diskmd/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/metalmike17/diskmd?style=for-the-badge&labelColor=0D0F14&color=FF2BD6"></a>
+  <img alt="License" src="https://img.shields.io/badge/license-MIT-3E7B82?style=flat-square&labelColor=0D0F14">
+  <a href="https://github.com/metalmike17/diskmd/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/metalmike17/diskmd?style=flat-square&labelColor=0D0F14&color=3E7B82"></a>
 </p>
 
 **Is your drive about to die? Find out in plain English.** **[DiskMD](https://github.com/metalmike17/diskmd)** reads the
@@ -119,12 +113,12 @@ healthy, watch it, back up now. No `smartctl` flags and no cryptic attribute tab
   <a href="https://github.com/metalmike17/diskmd"><img src="https://raw.githubusercontent.com/metalmike17/diskmd/main/docs/screenshot.png" width="620" alt="DiskMD checking four drives"></a>
 </p>
 
-- ✅ **CLI and a cyberpunk GUI**, with wear, temperature, life left and trend charts per drive
-- ✅ Catches **slow links** (an SSD stuck on USB 2.0, an NVMe running at x2) and **kernel I/O errors**
-- ✅ **Speed test** with KDiskMark's profiles, SMART **self-tests** and **daily alerts**
-- ✅ **Used-drive check** that spots drives with altered SMART history before you buy
-- ✅ **Shareable report** with serial numbers removed; nothing is uploaded
-- 📦 **AppImage**, **Fedora (rpm)**, **Debian/Ubuntu (deb)** and **Arch (PKGBUILD)**
+- **CLI and a cyberpunk GUI**, with wear, temperature, life left and trend charts per drive
+- Catches **slow links** (an SSD stuck on USB 2.0, an NVMe running at x2) and **kernel I/O errors**
+- **Speed test** with KDiskMark's profiles, SMART **self-tests** and **daily alerts**
+- **Used-drive check** that spots drives with altered SMART history before you buy
+- **Shareable report** with serial numbers removed; nothing is uploaded
+- **AppImage**, **Fedora (rpm)**, **Debian/Ubuntu (deb)** and **Arch (PKGBUILD)**
 
 </details>
 
@@ -134,8 +128,8 @@ healthy, watch it, back up now. No `smartctl` flags and no cryptic attribute tab
 
 <p>
   <a href="https://github.com/metalmike17/appimage-vault"><img alt="AppImage Vault early beta" src="https://img.shields.io/badge/AppImage%20Vault-0.1.1%20beta-FF2BD6?style=for-the-badge&labelColor=0D0F14"></a>
-  <img alt="License" src="https://img.shields.io/badge/license-GPL--3.0-00C8D6?style=for-the-badge&labelColor=0D0F14">
-  <a href="https://github.com/metalmike17/appimage-vault/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/metalmike17/appimage-vault?style=for-the-badge&labelColor=0D0F14&color=FF2BD6"></a>
+  <img alt="License" src="https://img.shields.io/badge/license-GPL--3.0-3E7B82?style=flat-square&labelColor=0D0F14">
+  <a href="https://github.com/metalmike17/appimage-vault/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/metalmike17/appimage-vault?style=flat-square&labelColor=0D0F14&color=3E7B82"></a>
 </p>
 
 **[AppImage Vault](https://github.com/metalmike17/appimage-vault)** is a desktop store for Linux AppImages published
@@ -152,10 +146,10 @@ and listed apps are **not safety-reviewed**, so check a project before you run i
   <a href="https://github.com/metalmike17/appimage-vault"><img src="https://raw.githubusercontent.com/metalmike17/appimage-vault/main/docs/screenshots/discover.png" width="620" alt="AppImage Vault's Discover page"></a>
 </p>
 
-- 🔎 **Search and sort** by category, recent updates, downloads or stars
-- 🧭 **Vault Picks** and starter collections for people new to Linux
-- 🗂️ Installs into one **App Images** folder and adds apps to your app menu
-- 📦 Downloads for **Arch**, **Fedora**, **Debian** and **Ubuntu**, plus an **AppImage**
+- **Search and sort** by category, recent updates, downloads or stars
+- **Vault Picks** and starter collections for people new to Linux
+- Installs into one **App Images** folder and adds apps to your app menu
+- Downloads for **Arch**, **Fedora**, **Debian** and **Ubuntu**, plus an **AppImage**
 
 </details>
 
@@ -165,7 +159,7 @@ and listed apps are **not safety-reviewed**, so check a project before you run i
 
 <p>
   <a href="https://github.com/metalmike17/protonmd"><img alt="ProtonMD" src="https://img.shields.io/github/v/release/metalmike17/protonmd?style=for-the-badge&labelColor=0D0F14&color=FF2BD6&label=ProtonMD"></a>
-  <img alt="License" src="https://img.shields.io/badge/license-GPL--3.0-00C8D6?style=for-the-badge&labelColor=0D0F14">
+  <img alt="License" src="https://img.shields.io/badge/license-GPL--3.0-3E7B82?style=flat-square&labelColor=0D0F14">
 </p>
 
 ### 🎮 Why does my game work on Windows and crash on Linux?
@@ -186,12 +180,12 @@ When the game fails, the error is rarely where the problem is.
 
 The usual suspects:
 
-- 🧱 **A missing 32-bit library.** The game is 32-bit, the driver package isn't, and nothing says so.
-- 🍷 **A half-created Wine prefix.** One interrupted first launch leaves a broken folder that quietly fails forever.
-- 🔢 **Kernel limits set for 2010.** `vm.max_map_count` is too low and big games crash with no explanation.
-- 🧪 **Launch options nobody remembers.** A fix from a forum post two years ago is now the thing breaking the game.
-- 🧩 **A missing runtime.** The game needs vcredist or .NET, and the prefix has neither.
-- 🛡️ **Anti-cheat.** Sometimes the answer really is "this one won't run", and knowing that saves hours.
+- **A missing 32-bit library.** The game is 32-bit, the driver package isn't, and nothing says so.
+- **A half-created Wine prefix.** One interrupted first launch leaves a broken folder that quietly fails forever.
+- **Kernel limits set for 2010.** `vm.max_map_count` is too low and big games crash with no explanation.
+- **Launch options nobody remembers.** A fix from a forum post two years ago is now the thing breaking the game.
+- **A missing runtime.** The game needs vcredist or .NET, and the prefix has neither.
+- **Anti-cheat.** Sometimes the answer really is "this one won't run", and knowing that saves hours.
 
 Each fix is easy once you know it. Finding it is the hard part. That's why I built ProtonMD: to help find it.
 
@@ -199,10 +193,10 @@ Each fix is easy once you know it. Finding it is the hard part. That's why I bui
   <a href="https://github.com/metalmike17/protonmd"><img src="https://raw.githubusercontent.com/metalmike17/protonmd/main/docs/screenshot.png" width="620" alt="ProtonMD checking a Steam game"></a>
 </p>
 
-- ✅ Finds Steam libraries on **external drives**, even ones Steam doesn't list
-- ✅ Backs up a prefix before resetting it, and never deletes without asking
-- ✅ Native **GTK4 + libadwaita** app, available as a **Flatpak** and an **AUR** package
-- ✅ Checks are plain Python and plain-data rules, so new known-fixes are easy to contribute
+- Finds Steam libraries on **external drives**, even ones Steam doesn't list
+- Backs up a prefix before resetting it, and never deletes without asking
+- Native **GTK4 + libadwaita** app, available as a **Flatpak** and an **AUR** package
+- Checks are plain Python and plain-data rules, so new known-fixes are easy to contribute
 
 **Got a game that won't run, or a fix you wish a tool would catch?**
 [Open an issue](https://github.com/metalmike17/protonmd/issues/new/choose). New checks are the best way to help.
@@ -215,8 +209,8 @@ Each fix is easy once you know it. Finding it is the hard part. That's why I bui
 
 <p>
   <a href="https://github.com/metalmike17/Ghostgrid"><img alt="GHOSTGRID" src="https://img.shields.io/badge/GHOSTGRID-1.1-FF2BD6?style=for-the-badge&labelColor=0D0F14"></a>
-  <img alt="Runs offline" src="https://img.shields.io/badge/runs-100%25%20offline-00C8D6?style=for-the-badge&labelColor=0D0F14">
-  <img alt="License" src="https://img.shields.io/badge/license-PolyForm%20NC-00C8D6?style=for-the-badge&labelColor=0D0F14">
+  <img alt="Runs offline" src="https://img.shields.io/badge/runs-100%25%20offline-3E7B82?style=for-the-badge&labelColor=0D0F14">
+  <img alt="License" src="https://img.shields.io/badge/license-PolyForm%20NC-3E7B82?style=flat-square&labelColor=0D0F14">
 </p>
 
 ### 🛰️ Where was this photo taken?
@@ -235,19 +229,19 @@ a map. **Photos are never uploaded.** Built for verification and research — fi
   <a href="https://github.com/metalmike17/Ghostgrid"><img src="assets/ghostgrid.jpg" width="620" alt="GHOSTGRID locating a photo on a map"></a>
 </p>
 
-- 🛰️ **GeoCLIP + StreetCLIP + a local vision LLM (Qwen2.5-VL)** each guess the location, then vote, with a consensus score
-- 🧬 **Deep metadata**: GPS, camera heading, true capture time, and hidden preview images that reveal a crop
-- 🔤 **Sign reader (OCR)** pulls street names, phone codes and domains; **sun, shadow and weather** cross-checks
-- 🗺️ **Compare** against Mapillary street-level and satellite imagery; save **case files** and export HTML/PDF reports
-- 🔒 **Everything runs on your GPU — nothing is uploaded.** Installs on Arch, Debian/Ubuntu, Fedora and openSUSE
+- **GeoCLIP + StreetCLIP + a local vision LLM (Qwen2.5-VL)** each guess the location, then vote, with a consensus score
+- **Deep metadata**: GPS, camera heading, true capture time, and hidden preview images that reveal a crop
+- **Sign reader (OCR)** pulls street names, phone codes and domains; **sun, shadow and weather** cross-checks
+- **Compare** against Mapillary street-level and satellite imagery; save **case files** and export HTML/PDF reports
+- **Everything runs on your GPU — nothing is uploaded.** Installs on Arch, Debian/Ubuntu, Fedora and openSUSE
 
 <img src="assets/divider.svg" width="100%" alt="">
 
 ## 🎬 termanim
 
 <p>
-  <a href="https://github.com/metalmike17/termanim/releases/latest"><img alt="termanim" src="https://img.shields.io/github/v/release/metalmike17/termanim?style=for-the-badge&labelColor=0D0F14&color=00C8D6&label=termanim"></a>
-  <img alt="License" src="https://img.shields.io/badge/license-MIT-FF2BD6?style=for-the-badge&labelColor=0D0F14">
+  <a href="https://github.com/metalmike17/termanim/releases/latest"><img alt="termanim" src="https://img.shields.io/github/v/release/metalmike17/termanim?style=for-the-badge&labelColor=0D0F14&color=3E7B82&label=termanim"></a>
+  <img alt="License" src="https://img.shields.io/badge/license-MIT-FF2BD6?style=flat-square&labelColor=0D0F14">
 </p>
 
 **[termanim](https://github.com/metalmike17/termanim)** gives your terminal an entrance. On KDE Plasma (Wayland),
@@ -264,9 +258,9 @@ summons a drop-down terminal with the same animations.
   <a href="https://github.com/metalmike17/termanim"><img src="https://raw.githubusercontent.com/metalmike17/termanim/main/media/demo.gif" width="620" alt="termanim demo"></a>
 </p>
 
-- 🎞️ **11 animations**: gravity, paddle, slingshot, glitch, fade, slide, shake, pendulum, orbit, yoyo and random
-- ⌨️ **F12** drop-down terminal, with a GTK4 + libadwaita settings window
-- 📦 Available as a release tarball and an **AUR** package (`PKGBUILD` included)
+- **11 animations**: gravity, paddle, slingshot, glitch, fade, slide, shake, pendulum, orbit, yoyo and random
+- **F12** drop-down terminal, with a GTK4 + libadwaita settings window
+- Available as a release tarball and an **AUR** package (`PKGBUILD` included)
 
 </details>
 
@@ -276,7 +270,7 @@ summons a drop-down terminal with the same animations.
 
 <p>
   <a href="https://github.com/metalmike17/whyslow/releases/latest"><img alt="WhySlow" src="https://img.shields.io/github/v/release/metalmike17/whyslow?style=for-the-badge&labelColor=0D0F14&color=FF2BD6&label=WhySlow"></a>
-  <img alt="License" src="https://img.shields.io/badge/license-GPL--3.0-00C8D6?style=for-the-badge&labelColor=0D0F14">
+  <img alt="License" src="https://img.shields.io/badge/license-GPL--3.0-3E7B82?style=flat-square&labelColor=0D0F14">
 </p>
 
 **[WhySlow](https://github.com/metalmike17/whyslow)** answers the question every Linux user asks: *why did my PC just
@@ -293,11 +287,11 @@ program responsible, says what that program is, and what to do about it.
   <a href="https://github.com/metalmike17/whyslow"><img src="https://raw.githubusercontent.com/metalmike17/whyslow/main/docs/screenshot.png" width="620" alt="WhySlow explaining a CPU slowdown"></a>
 </p>
 
-- ✅ **Black box**: explains a freeze or crash even after a hard reset
-- ✅ **Game stutter**: lines MangoHud frame times up with what the system was doing
-- ✅ **Hardware gotchas, laptop battery drain and slow boot**, each with the evidence behind the answer
-- ✅ **Shareable report** with your username, paths and drive names removed; nothing is uploaded
-- ✅ Packages for **Fedora, Arch and Debian/Ubuntu**, plus an **AppImage**
+- **Black box**: explains a freeze or crash even after a hard reset
+- **Game stutter**: lines MangoHud frame times up with what the system was doing
+- **Hardware gotchas, laptop battery drain and slow boot**, each with the evidence behind the answer
+- **Shareable report** with your username, paths and drive names removed; nothing is uploaded
+- Packages for **Fedora, Arch and Debian/Ubuntu**, plus an **AppImage**
 
 </details>
 
@@ -319,13 +313,13 @@ Built for verification and research: finding places, not people.
 
 ## 🧰 Tools
 
-![Python](https://img.shields.io/badge/-Python-0D0F14?style=flat-square&logo=python&logoColor=00C8D6&labelColor=0D0F14)
-![C#](https://img.shields.io/badge/-C%23-0D0F14?style=flat-square&logo=dotnet&logoColor=00C8D6)
-![GTK](https://img.shields.io/badge/-GTK4-0D0F14?style=flat-square&logo=gtk&logoColor=00C8D6)
-![Flatpak](https://img.shields.io/badge/-Flatpak-0D0F14?style=flat-square&logo=flatpak&logoColor=00C8D6)
-![Arch](https://img.shields.io/badge/-Arch%20Linux-0D0F14?style=flat-square&logo=archlinux&logoColor=00C8D6)
-![Node.js](https://img.shields.io/badge/-Node.js-0D0F14?style=flat-square&logo=nodedotjs&logoColor=00C8D6)
-![Flutter](https://img.shields.io/badge/-Flutter-0D0F14?style=flat-square&logo=flutter&logoColor=00C8D6)
+![Python](https://img.shields.io/badge/-Python-0D0F14?style=flat-square&logo=python&logoColor=3E7B82&labelColor=0D0F14)
+![C#](https://img.shields.io/badge/-C%23-0D0F14?style=flat-square&logo=dotnet&logoColor=3E7B82)
+![GTK](https://img.shields.io/badge/-GTK4-0D0F14?style=flat-square&logo=gtk&logoColor=3E7B82)
+![Flatpak](https://img.shields.io/badge/-Flatpak-0D0F14?style=flat-square&logo=flatpak&logoColor=3E7B82)
+![Arch](https://img.shields.io/badge/-Arch%20Linux-0D0F14?style=flat-square&logo=archlinux&logoColor=3E7B82)
+![Node.js](https://img.shields.io/badge/-Node.js-0D0F14?style=flat-square&logo=nodedotjs&logoColor=3E7B82)
+![Flutter](https://img.shields.io/badge/-Flutter-0D0F14?style=flat-square&logo=flutter&logoColor=3E7B82)
 
 **Setup:** CachyOS · Hyprland · Ghostty
 
