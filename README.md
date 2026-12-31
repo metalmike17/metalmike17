@@ -21,7 +21,7 @@
 <a href="https://github.com/metalmike17/WinBlazer"><img src="assets/card-winblazer.svg" width="32%" alt="WinBlazer (beta)"></a>
 <a href="https://github.com/metalmike17/diskmd"><img src="assets/card-diskmd.svg" width="32%" alt="DiskMD"></a>
 <a href="https://github.com/metalmike17/appimage-vault"><img src="assets/card-appimagevault.svg" width="32%" alt="AppImage Vault"></a>
-<a href="https://github.com/metalmike17/Ghostwire-OSINT"><img src="assets/card-ghostwire.svg" width="32%" alt="GHOSTWIRE"></a>
+<a href="https://ghostgrid.ghostgrid-site.workers.dev"><img src="assets/card-ghostgrid.svg" width="32%" alt="GHOSTGRID"></a>
 <a href="https://github.com/metalmike17/protonmd"><img src="assets/card-protonmd.svg" width="32%" alt="ProtonMD"></a>
 <a href="https://github.com/metalmike17/termanim"><img src="assets/card-termanim.svg" width="32%" alt="termanim"></a>
 <a href="https://github.com/metalmike17/whyslow"><img src="assets/card-whyslow.svg" width="32%" alt="WhySlow"></a>
@@ -210,32 +210,35 @@ Each fix is easy once you know it. Finding it is the hard part. That's why I bui
 
 <img src="assets/divider.svg" width="100%" alt="">
 
-## 👻 GHOSTWIRE
+## 🛰️ GHOSTGRID
 
 <p>
-  <a href="https://github.com/metalmike17/Ghostwire-OSINT/releases/latest"><img alt="GHOSTWIRE" src="https://img.shields.io/github/v/release/metalmike17/Ghostwire-OSINT?style=for-the-badge&labelColor=0D0F14&color=FF2BD6&label=GHOSTWIRE"></a>
-  <img alt="License" src="https://img.shields.io/badge/license-MIT-00C8D6?style=for-the-badge&labelColor=0D0F14">
+  <a href="https://ghostgrid.ghostgrid-site.workers.dev"><img alt="GHOSTGRID" src="https://img.shields.io/badge/GHOSTGRID-1.1-FF2BD6?style=for-the-badge&labelColor=0D0F14"></a>
+  <img alt="Runs offline" src="https://img.shields.io/badge/runs-100%25%20offline-00C8D6?style=for-the-badge&labelColor=0D0F14">
+  <img alt="License" src="https://img.shields.io/badge/license-PolyForm%20NC-00C8D6?style=for-the-badge&labelColor=0D0F14">
 </p>
 
-**[GHOSTWIRE](https://github.com/metalmike17/Ghostwire-OSINT)** brings OSINT tools (research using public information)
-into one desktop app. Use it lawfully and respect people's privacy. Pick a module, fill in a target, hit **Start**, and watch the results stream in. No flags to
-remember and no copy-pasting between terminals.
+### 🛰️ Where was this photo taken?
 
-**[⬇️ Download GHOSTWIRE](https://github.com/metalmike17/Ghostwire-OSINT/releases/latest)**
+**[GHOSTGRID](https://ghostgrid.ghostgrid-site.workers.dev)** works out where a photo or video was taken, entirely on
+your own machine. Four AI engines and a deep metadata reader each make a guess, then vote on a single answer shown on
+a map. **Photos are never uploaded.** Built for verification and research — finding places, not people.
+
+**[🌐 Website](https://ghostgrid.ghostgrid-site.workers.dev)** · **[⬇️ Download](https://ghostgrid.ghostgrid-site.workers.dev)**
 
 <details>
 <summary><b>&#128269; See features and screenshot</b> (click to open)</summary>
 <br>
 
 <p align="center">
-  <a href="https://github.com/metalmike17/Ghostwire-OSINT"><img src="https://raw.githubusercontent.com/metalmike17/Ghostwire-OSINT/main/docs/screenshot.png" width="620" alt="GHOSTWIRE desktop app"></a>
+  <a href="https://ghostgrid.ghostgrid-site.workers.dev"><img src="assets/ghostgrid.jpg" width="620" alt="GHOSTGRID locating a photo on a map"></a>
 </p>
 
-- 🔎 **12 modules**: username, email, phone, Instagram, domain, IP, Wayback, metadata, GitHub, network, breach and crawl
-- 📦 Downloads for **Linux** (AppImage, deb, rpm, Flatpak), plus experimental **Windows** and **macOS** builds
-- 🔓 Free and open source under MIT, using public sources only
-
-</details>
+- 🛰️ **GeoCLIP + StreetCLIP + a local vision LLM (Qwen2.5-VL)** each guess the location, then vote, with a consensus score
+- 🧬 **Deep metadata**: GPS, camera heading, true capture time, and hidden preview images that reveal a crop
+- 🔤 **Sign reader (OCR)** pulls street names, phone codes and domains; **sun, shadow and weather** cross-checks
+- 🗺️ **Compare** against Mapillary street-level and satellite imagery; save **case files** and export HTML/PDF reports
+- 🔒 **Everything runs on your GPU — nothing is uploaded.** Installs on Arch, Debian/Ubuntu, Fedora and openSUSE
 
 <img src="assets/divider.svg" width="100%" alt="">
 
@@ -303,9 +306,9 @@ program responsible, says what that program is, and what to do about it.
 
 **CyberSec grad &amp; pentester | Ethical hacker**
 
-**Featured project: [GHOSTWIRE](https://github.com/metalmike17/Ghostwire-OSINT).** A desktop toolkit for OSINT
-(research using public information), with modules for usernames, domains, IP addresses, metadata and more.
-Use it lawfully and respect people's privacy.
+**Featured project: [GHOSTGRID](https://ghostgrid.ghostgrid-site.workers.dev).** An offline image-geolocation & OSINT
+terminal that works out where a photo or video was taken, entirely on your own machine — nothing is uploaded.
+Built for verification and research: finding places, not people.
 
 <img src="assets/divider.svg" width="100%" alt="">
 
