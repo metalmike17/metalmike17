@@ -7,6 +7,7 @@
 <img alt="CachyOS" src="https://img.shields.io/badge/CachyOS-daily%20driver-00C8D6?style=for-the-badge&labelColor=0D0F14&logo=archlinux&logoColor=white">
 <img alt="Location" src="https://img.shields.io/badge/Wilmington%2C%20NC-FF2BD6?style=for-the-badge&labelColor=0D0F14&logo=googlemaps&logoColor=white">
 <a href="https://github.com/metalmike17?tab=repositories"><img alt="Repos" src="https://img.shields.io/badge/open%20source-7%20projects-00C8D6?style=for-the-badge&labelColor=0D0F14"></a>
+<a href="https://ko-fi.com/metalmike17"><img alt="Buy me a coffee" src="https://img.shields.io/badge/%E2%98%95%20buy%20me%20a%20coffee-FF2BD6?style=for-the-badge&labelColor=0D0F14&logo=kofi&logoColor=white"></a>
 
 <br><br>
 
@@ -331,4 +332,8 @@ Built for verification and research: finding places, not people.
 <img src="assets/divider.svg" width="100%" alt="">
 
 
-<p align="center"><i>If one of these tools helps you, a ⭐ on its project is appreciated.</i></p>
+<p align="center">
+  <a href="https://ko-fi.com/metalmike17"><img alt="Buy me a coffee on Ko-fi" src="https://img.shields.io/badge/%E2%98%95%20Buy%20me%20a%20coffee-FF2BD6?style=for-the-badge&labelColor=0D0F14&logo=kofi&logoColor=white"></a>
+</p>
+
+<p align="center"><i>If one of these tools helps you, a ⭐ on its project — or a coffee — is always appreciated.</i></p>
