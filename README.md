@@ -22,7 +22,7 @@
 <a href="https://github.com/metalmike17/WinBlazer"><img src="assets/card-winblazer.svg" width="32%" alt="WinBlazer (beta)"></a>
 <a href="https://github.com/metalmike17/diskmd"><img src="assets/card-diskmd.svg" width="32%" alt="DiskMD"></a>
 <a href="https://github.com/metalmike17/appimage-vault"><img src="assets/card-appimagevault.svg" width="32%" alt="AppImage Vault"></a>
-<a href="https://ghostgrid.ghostgrid-site.workers.dev"><img src="assets/card-ghostgrid.svg" width="32%" alt="GHOSTGRID"></a>
+<a href="https://github.com/metalmike17/Ghostgrid"><img src="assets/card-ghostgrid.svg" width="32%" alt="GHOSTGRID"></a>
 <a href="https://github.com/metalmike17/protonmd"><img src="assets/card-protonmd.svg" width="32%" alt="ProtonMD"></a>
 <a href="https://github.com/metalmike17/termanim"><img src="assets/card-termanim.svg" width="32%" alt="termanim"></a>
 <a href="https://github.com/metalmike17/whyslow"><img src="assets/card-whyslow.svg" width="32%" alt="WhySlow"></a>
@@ -214,25 +214,25 @@ Each fix is easy once you know it. Finding it is the hard part. That's why I bui
 ## 🛰️ GHOSTGRID
 
 <p>
-  <a href="https://ghostgrid.ghostgrid-site.workers.dev"><img alt="GHOSTGRID" src="https://img.shields.io/badge/GHOSTGRID-1.1-FF2BD6?style=for-the-badge&labelColor=0D0F14"></a>
+  <a href="https://github.com/metalmike17/Ghostgrid"><img alt="GHOSTGRID" src="https://img.shields.io/badge/GHOSTGRID-1.1-FF2BD6?style=for-the-badge&labelColor=0D0F14"></a>
   <img alt="Runs offline" src="https://img.shields.io/badge/runs-100%25%20offline-00C8D6?style=for-the-badge&labelColor=0D0F14">
   <img alt="License" src="https://img.shields.io/badge/license-PolyForm%20NC-00C8D6?style=for-the-badge&labelColor=0D0F14">
 </p>
 
 ### 🛰️ Where was this photo taken?
 
-**[GHOSTGRID](https://ghostgrid.ghostgrid-site.workers.dev)** works out where a photo or video was taken, entirely on
+**[GHOSTGRID](https://github.com/metalmike17/Ghostgrid)** works out where a photo or video was taken, entirely on
 your own machine. Four AI engines and a deep metadata reader each make a guess, then vote on a single answer shown on
 a map. **Photos are never uploaded.** Built for verification and research — finding places, not people.
 
-**[🌐 Website](https://ghostgrid.ghostgrid-site.workers.dev)** · **[⬇️ Download](https://ghostgrid.ghostgrid-site.workers.dev)**
+**[🌐 Website](https://ghostgrid.ghostgrid-site.workers.dev)** · **[⬇️ Download](https://github.com/metalmike17/Ghostgrid#install)**
 
 <details>
 <summary><b>&#128269; See features and screenshot</b> (click to open)</summary>
 <br>
 
 <p align="center">
-  <a href="https://ghostgrid.ghostgrid-site.workers.dev"><img src="assets/ghostgrid.jpg" width="620" alt="GHOSTGRID locating a photo on a map"></a>
+  <a href="https://github.com/metalmike17/Ghostgrid"><img src="assets/ghostgrid.jpg" width="620" alt="GHOSTGRID locating a photo on a map"></a>
 </p>
 
 - 🛰️ **GeoCLIP + StreetCLIP + a local vision LLM (Qwen2.5-VL)** each guess the location, then vote, with a consensus score
@@ -307,7 +307,7 @@ program responsible, says what that program is, and what to do about it.
 
 **CyberSec grad &amp; pentester | Ethical hacker**
 
-**Featured project: [GHOSTGRID](https://ghostgrid.ghostgrid-site.workers.dev).** An offline image-geolocation & OSINT
+**Featured project: [GHOSTGRID](https://github.com/metalmike17/Ghostgrid).** An offline image-geolocation & OSINT
 terminal that works out where a photo or video was taken, entirely on your own machine — nothing is uploaded.
 Built for verification and research: finding places, not people.
 
