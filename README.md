@@ -225,7 +225,7 @@ Each fix is easy once you know it. Finding it is the hard part. That's why I bui
 your own machine. Four AI engines and a deep metadata reader each make a guess, then vote on a single answer shown on
 a map. **Photos are never uploaded.** Built for verification and research — finding places, not people.
 
-**[🌐 Website](https://ghostgrid.ghostgrid-site.workers.dev)** · **[⬇️ Download](https://github.com/metalmike17/Ghostgrid#install)**
+**[🌐 Website](https://ghostgrid.ghostgrid-site.workers.dev)** · **[⬇️ Download](https://github.com/metalmike17/Ghostgrid/releases/latest)**
 
 <details>
 <summary><b>&#128269; See features and screenshot</b> (click to open)</summary>
