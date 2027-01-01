@@ -6,7 +6,7 @@
 
 <img alt="CachyOS" src="https://img.shields.io/badge/CachyOS-daily%20driver-3E7B82?style=for-the-badge&labelColor=0D0F14&logo=archlinux&logoColor=white">
 <img alt="Location" src="https://img.shields.io/badge/Wilmington%2C%20NC-FF2BD6?style=for-the-badge&labelColor=0D0F14&logo=googlemaps&logoColor=white">
-<a href="https://github.com/metalmike17?tab=repositories"><img alt="Repos" src="https://img.shields.io/badge/open%20source-7%20projects-3E7B82?style=for-the-badge&labelColor=0D0F14"></a>
+<a href="https://github.com/metalmike17?tab=repositories"><img alt="Repos" src="https://img.shields.io/badge/open%20source-8%20projects-3E7B82?style=for-the-badge&labelColor=0D0F14"></a>
 <a href="https://ko-fi.com/metalmike17"><img alt="Buy me a coffee" src="https://img.shields.io/badge/%E2%98%95%20buy%20me%20a%20coffee-FF2BD6?style=for-the-badge&labelColor=0D0F14&logo=kofi&logoColor=white"></a>
 
 <br><br>
@@ -18,7 +18,7 @@
 <a href="https://github.com/metalmike17/appimage-vault"><img src="assets/card-appimagevault.svg" width="32%" alt="AppImage Vault"></a>
 <a href="https://github.com/metalmike17/Ghostgrid"><img src="assets/card-ghostgrid.svg" width="32%" alt="GHOSTGRID"></a>
 <a href="https://github.com/metalmike17/protonmd"><img src="assets/card-protonmd.svg" width="32%" alt="ProtonMD"></a>
-<a href="https://github.com/metalmike17/termanim"><img src="assets/card-termanim.svg" width="32%" alt="termanim"></a>
+<a href="https://github.com/metalmike17/RePressed"><img src="assets/card-repressed.svg" width="32%" alt="RePressed"></a>
 <a href="https://github.com/metalmike17/whyslow"><img src="assets/card-whyslow.svg" width="32%" alt="WhySlow"></a>
 <a href="#-tools"><img src="assets/card-about.svg" width="32%" alt="About me: tools and setup"></a>
 <a href="https://github.com/metalmike17?tab=repositories"><img src="assets/card-allprojects.svg" width="32%" alt="All projects"></a>
@@ -234,6 +234,47 @@ a map. **Photos are never uploaded.** Built for verification and research — fi
 - **Sign reader (OCR)** pulls street names, phone codes and domains; **sun, shadow and weather** cross-checks
 - **Compare** against Mapillary street-level and satellite imagery; save **case files** and export HTML/PDF reports
 - **Everything runs on your GPU — nothing is uploaded.** Installs on Arch, Debian/Ubuntu, Fedora and openSUSE
+
+</details>
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+## 🎚️ RePressed
+
+<p>
+  <a href="https://github.com/metalmike17/RePressed/releases/latest"><img alt="RePressed" src="https://img.shields.io/github/v/release/metalmike17/RePressed?style=for-the-badge&labelColor=0D0F14&color=FF2BD6&label=RePressed"></a>
+  <img alt="License" src="https://img.shields.io/badge/license-MIT-3E7B82?style=flat-square&labelColor=0D0F14">
+  <a href="https://github.com/metalmike17/RePressed/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/metalmike17/RePressed?style=flat-square&labelColor=0D0F14&color=3E7B82"></a>
+</p>
+
+### 🎙️ Change the microphone after the song is finished
+
+**[RePressed](https://github.com/metalmike17/RePressed)** is a studio rack and a pair of turntables for the music you
+already have. Drop in an album and it comes back mastered. Then lift the vocal out of a song, run it through a
+different microphone and preamp, add effects, and scratch it with your phone as the record. **Your music never leaves
+your computer.**
+
+**[⬇️ Download RePressed](https://github.com/metalmike17/RePressed/releases/latest)** for Windows and Linux
+
+<p align="center">
+  <a href="https://github.com/metalmike17/RePressed"><img src="https://raw.githubusercontent.com/metalmike17/RePressed/main/docs/scratching.webp" width="720" alt="Scratching a vocal on the RePressed turntables"></a>
+</p>
+
+<details>
+<summary><b>&#128269; See features and screenshot</b> (click to open)</summary>
+<br>
+
+<p align="center">
+  <a href="https://github.com/metalmike17/RePressed"><img src="https://raw.githubusercontent.com/metalmike17/RePressed/main/docs/mastering.webp" width="620" alt="The RePressed mastering rack"></a>
+</p>
+
+- **Automatic mastering** for whole albums, with every knob yours to change
+- **10 microphones and 8 preamps** to try on a finished vocal, imitating the character of studio classics
+- **Vocal effects**: de-esser, compressor, reverb, echo, doubler and body
+- **Stem mixer** for vocals, drums, bass and everything else, plus vinyl, tape and clipping **clean-up**
+- **Two turntables** with a scratch mixer, pads, beat loops and effects, played from **your phone**
+
+</details>
 
 <img src="assets/divider.svg" width="100%" alt="">
 
